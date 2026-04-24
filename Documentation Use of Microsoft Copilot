@@ -1,0 +1,13 @@
+Microsoft Copilot played an important role in developing the User Management API. It assisted in the following ways:
+
+Helped generate the initial ASP.NET Core Web API project structure, including basic setup in Program.cs.
+Suggested the User model class, including properties such as Id, Name, and Email.
+Generated CRUD API endpoints (GET, POST, PUT, DELETE) in the controller, saving development time.
+Assisted in writing clean and structured controller logic for handling HTTP requests and responses.
+Provided suggestions to fix syntax errors and warnings, improving code quality.
+Helped implement proper HTTP status codes such as 200 OK, 404 Not Found, and 201 Created.
+Assisted in integrating Swagger for API documentation and testing.
+Improved code readability by suggesting best practices and formatting.
+Helped debug issues related to package dependencies and configuration.
+
+Overall, Copilot enhanced productivity by reducing manual coding effort and providing intelligent code suggestions.
